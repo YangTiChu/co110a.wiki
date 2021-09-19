@@ -11,6 +11,8 @@ CHIP Not {
 }
 ```
 
+![]
+
 # AND
 
 ```hdl
@@ -24,6 +26,7 @@ CHIP And {
     Not(in=ab, out=out);
 }
 ```
+![AND](https://yangtichu.github.io/co110a/圖/And.png)
 
 # OR
 
