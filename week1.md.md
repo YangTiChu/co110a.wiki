@@ -11,8 +11,6 @@ CHIP Not {
 }
 ```
 
-![NOT](https://raw.githubusercontent.com/wiki/YangTiChu/co110a/NOT.png)
-
 # AND
 
 ```hdl
@@ -26,8 +24,6 @@ CHIP And {
     Not(in=ab, out=out);
 }
 ```
-
-![AND](https://raw.githubusercontent.com/wiki/YangTiChu/co110a/AND.png)
 
 # OR
 
