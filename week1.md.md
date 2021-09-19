@@ -11,6 +11,8 @@ CHIP Not {
 }
 ```
 
+![NOT](https://raw.githubusercontent.com/wiki/YangTiChu/co110a.wiki.git/NOT.png)
+
 # AND
 
 ```hdl
