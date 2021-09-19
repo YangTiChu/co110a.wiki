@@ -27,6 +27,8 @@ CHIP And {
 }
 ```
 
+![AND](https://raw.githubusercontent.com/wiki/YangTiChu/co110a/AND.png)
+
 # OR
 
 ```hdl
