@@ -11,7 +11,7 @@ CHIP Not {
 }
 ```
 
-![]
+![NOT](https://yangtichu.github.io/co110a/圖/Not.png)
 
 # AND
 
@@ -26,6 +26,7 @@ CHIP And {
     Not(in=ab, out=out);
 }
 ```
+
 ![AND](https://yangtichu.github.io/co110a/圖/And.png)
 
 # OR
@@ -42,6 +43,8 @@ CHIP Or {
     Nand(a=ia, b=ib, out=out);
 }
 ```
+
+![OR](https://yangtichu.github.io/co110a/圖/Or.png)
 
 # XOR
 
@@ -60,6 +63,8 @@ CHIP Xor {
 }
 ```
 
+![XOR](https://yangtichu.github.io/co110a/圖/XOr.png)
+
 # MUX
 
 ```hdl
@@ -76,6 +81,8 @@ CHIP Mux {
 }
 ```
 
+![MUX](https://yangtichu.github.io/co110a/圖/Mux.png)
+
 # DMUX
 
 ```hdl
@@ -90,3 +97,5 @@ CHIP DMux {
     And(a=in, b=sel, out=b);
 }
 ```
+
+![DMUX](https://yangtichu.github.io/co110a/圖/DMux.png)
