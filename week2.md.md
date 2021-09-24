@@ -219,7 +219,7 @@ CHIP DMux8Way {
 
 # 迪摩根定理證明
 
-![迪摩根定理證明](https://yangtichu.github.io/co110a/圖/迪摩根定理證明.jpg)
+![迪摩根證明](https://yangtichu.github.io/co110a/圖/迪摩根證明.jpg)
 
 # 七段顯示器
 
