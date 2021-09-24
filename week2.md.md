@@ -216,3 +216,17 @@ CHIP DMux8Way {
 ```
 
 ![DMux8Way](https://yangtichu.github.io/co110a/圖/DMux8Way.jpg)
+
+# 迪摩根定理證明
+
+![迪摩根定理證明](https://yangtichu.github.io/co110a/圖/迪摩根定理證明.jpg)
+
+# 七段顯示器
+
+本人27號(g)
+
+![七段顯示器-g](https://yangtichu.github.io/co110a/圖/七段顯示器-g.jpg)
+
+之前數位邏輯實習畫的
+
+![七段顯示器](https://yangtichu.github.io/co110a/圖/七段顯示器(含relay).png)
