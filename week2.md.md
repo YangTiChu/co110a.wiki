@@ -227,6 +227,7 @@ CHIP DMux8Way {
 
 ![七段顯示器-g](https://yangtichu.github.io/co110a/圖/七段顯示器-g.jpg)
 
+
 ![七段顯示器g電路](https://yangtichu.github.io/co110a/圖/七段顯示器g電路.jpg)
 
 之前數位邏輯實習畫的
