@@ -1,4 +1,4 @@
-#HalfAdder
+# HalfAdder
 
 ```hdl
 CHIP HalfAdder {
@@ -15,7 +15,7 @@ CHIP HalfAdder {
 
 ![HalfAdder](https://yangtichu.github.io/co110a/圖/HalfAdder.jpg)
 
-#FullAdder
+# FullAdder
 
 ```hdl
 CHIP FullAdder {
@@ -33,7 +33,7 @@ CHIP FullAdder {
 
 ![FullAdder](https://yangtichu.github.io/co110a/圖/FullAdder.jpg)
 
-#Add16
+# Add16
 
 ```hdl
 CHIP Add16 {
@@ -63,7 +63,7 @@ CHIP Add16 {
 
 ![Add16](https://yangtichu.github.io/co110a/圖/Add16.jpg)
 
-#Inc16
+# Inc16
 
 ```hdl
 CHIP Inc16 {
