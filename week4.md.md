@@ -40,7 +40,7 @@ CHIP ALU {
 
    And16(a[0..15]=true, b=noo, out[15]=ng, out[0..14]=drop);
 
-   Or16(a=noo,b=false, out=out);
+   Or16(a=noo,b=false, out=out); //noo=output
 }
 ```
 
