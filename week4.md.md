@@ -43,3 +43,5 @@ CHIP ALU {
    Or16(a=noo,b=false, out=out);
 }
 ```
+
+![ALU](https://yangtichu.github.io/co110a/圖/ALU.jpg)
