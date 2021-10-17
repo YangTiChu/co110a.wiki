@@ -11,6 +11,9 @@ CHIP Bit {
     DFF(in=a, out=out, out=gayout);
 }
 ```
+
+![Bit](https://yangtichu.github.io/co110a/圖/Bit.jpg)
+
 # Register
 
 ```hdl
@@ -39,6 +42,8 @@ CHIP Register {
 }
 ```
 
+![Register](https://yangtichu.github.io/co110a/圖/Register.jpg)
+
 # RAM8
 
 ```hdl
@@ -60,3 +65,5 @@ CHIP RAM8 {
     Mux8Way16(a=ra, b=rb, c=rc, d=rd, e=re, f=rf, g=rg, h=rh, sel=address, out=out);
 }
 ```
+
+![RAM8](https://yangtichu.github.io/co110a/圖/RAM8.jpg)
