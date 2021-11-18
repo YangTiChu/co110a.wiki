@@ -23,6 +23,8 @@ CHIP RAM64 {
 }
 ```
 
+![RAM64](https://yangtichu.github.io/co110a/圖/RAM64.jpg)
+
 # RAM512
 
 ```hdl
@@ -47,6 +49,8 @@ CHIP RAM512 {
 
 }
 ```
+
+![RAM512](https://yangtichu.github.io/co110a/圖/RAM512.jpg)
 
 # RAM4K
 
@@ -73,6 +77,8 @@ CHIP RAM4K {
 }
 ```
 
+![RAM4K](https://yangtichu.github.io/co110a/圖/RAM4K.jpg)
+
 # RAM16K
 
 ```hdl
@@ -94,6 +100,8 @@ CHIP RAM16K {
 }
 ```
 
+![RAM16K](https://yangtichu.github.io/co110a/圖/RAM16K.jpg)
+
 # PC
 
 ```hdl
@@ -112,3 +120,5 @@ CHIP PC {
     
 }
 ```
+
+![PC](https://yangtichu.github.io/co110a/圖/PC.jpg)
