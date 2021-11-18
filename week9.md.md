@@ -15,3 +15,7 @@ CHIP Memory {
     Mux4Way16(a=ramout, b=ramout, c=scrout, d=kbdout, sel=address[13..14], out=out);
 }
 ```
+
+![Memory](https://yangtichu.github.io/co110a/圖/Memory.jpg)
+
+# Computer
