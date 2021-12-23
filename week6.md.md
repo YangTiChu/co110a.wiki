@@ -1,3 +1,5 @@
+圖片參見nand2tetris PPT & 老師課堂畫的
+
 # RAM64
 
 ```hdl
