@@ -1,3 +1,7 @@
+[程式碼參考](https://github.com/havivha/Nand2Tetris/blob/master/05/Memory.hdl)
+
+圖片參見nand2tetris PPT
+
 # Memory
 
 ```hdl
