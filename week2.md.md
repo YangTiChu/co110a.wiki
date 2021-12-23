@@ -1,3 +1,5 @@
+[圖片參考](https://note.com/tango9512357/n/n326875c4c353)
+
 # Not16
 
 ```hdl
