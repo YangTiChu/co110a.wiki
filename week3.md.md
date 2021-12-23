@@ -1,3 +1,5 @@
+[參考](https://tomorrow0w0.gitbooks.io/nand2tetris-homework/content/chapter2/Add16.html)
+
 # HalfAdder
 
 ```hdl
