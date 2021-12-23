@@ -1,3 +1,7 @@
+[程式碼複製](https://people.duke.edu/~nts9/logicgates/ALU.hdl)
+
+圖片參考老師上課畫的
+
 # ALU
 
 ```hdl
