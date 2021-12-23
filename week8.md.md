@@ -1,3 +1,7 @@
+[程式碼複製](https://people.duke.edu/~nts9/logicgates/CPU.hdl)
+
+圖片參見nand2tetris PPT
+
 # CPU
 
 ```
