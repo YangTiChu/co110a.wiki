@@ -1,3 +1,5 @@
+圖片參見nand2tetris PPT
+
 # Bit
 
 ```hdl
