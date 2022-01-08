@@ -60,4 +60,6 @@ CHIP CPU {
 
 c -> control bit 來自 instruction 
 
+ALU後面是PC的部分，老師上次有講解，但我記不清了，只記得是處理跳躍的部分qwq
+
 ![CPU](https://yangtichu.github.io/co110a/圖/CPU.jpg)
