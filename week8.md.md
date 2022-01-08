@@ -19,17 +19,19 @@ CHIP CPU {
         pc[15];          // address of next instruction
 
     PARTS:
-    // Put your code here:
     Not(in=instruction[15],out=ni);
-	Mux16(a=outtM,b=instruction,sel=ni,out=i);
+    Mux16(a=outtM,b=instruction,sel=ni,out=i);
 
-	Or(a=ni,b=instruction[5],out=intoA);
-	ARegister(in=i,load=intoA,out=A,out[0..14]=addressM);
+    Or(a=ni,b=instruction[5],out=intoA);
+    ARegister(in=i,load=intoA,out=A,out[0..14]=addressM);
 
-	And(a=instruction[15],b=instruction[12],out=AorM);
-	Mux16(a=A,b=inM,sel=AorM,out=AM);
+    And(a=instruction[15],b=instruction[12],out=AorM);
+    Mux16(a=A,b=inM,sel=AorM,out=AM);
 	
-	ALU(x=D,y=AM,zx=instruction[11],nx=instruction[10],zy=instruction[9],ny=instruction[8],f=instruction[7],no=instruction[6],out=outtM,out=outM,zr=zr,ng=ng);
+	 
+ 
+ 
+ ALU(x=D,y=AM,zx=instruction[11],nx=instruction[10],zy=instruction[9],ny=instruction[8],f=instruction[7],no=instruction[6],out=outtM,out=outM,zr=zr,ng=ng);
 
 	And(a=instruction[15],b=instruction[4],out=intoD);
 	DRegister(in=outtM,load=intoD,out=D);
@@ -38,14 +40,14 @@ CHIP CPU {
 
 	Not(in=ng,out=pos);
 	Not(in=zr,out=nzr);
-	And(a=instruction[15],b=instruction[0],out=jgt);
+	And(a=instruction[15],b=instruction[0],out=jgt); // JGT: if(ALU out > 0) jump
 	And(a=pos,b=nzr,out=posnzr);
 	And(a=jgt,b=posnzr,out=ld1);
 
-	And(a=instruction[15],b=instruction[1],out=jeq);
+	And(a=instruction[15],b=instruction[1],out=jeq); // JEQ: if(ALU out = 0) jump
 	And(a=jeq,b=zr,out=ld2);
 
-	And(a=instruction[15],b=instruction[2],out=jlt);
+	And(a=instruction[15],b=instruction[2],out=jlt); // JLT: if(ALU out < 0) jump
 	And(a=jlt,b=ng,out=ld3);
 
 	Or(a=ld1,b=ld2,out=ldt);
@@ -55,5 +57,7 @@ CHIP CPU {
 
 }
 ```
+
+c -> control bit 來自 instruction 
 
 ![CPU](https://yangtichu.github.io/co110a/圖/CPU.jpg)
