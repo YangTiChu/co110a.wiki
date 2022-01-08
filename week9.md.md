@@ -40,4 +40,4 @@ CHIP Computer {
 }
 ```
 
-![Memory](https://yangtichu.github.io/co110a/圖/Computer.png)
+![Computer](https://yangtichu.github.io/co110a/圖/Computer.png)
