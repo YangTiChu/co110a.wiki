@@ -39,3 +39,5 @@ CHIP Computer {
 	Memory(in=outM,load=writeM,address=addressM,out=inM);
 }
 ```
+
+![Memory](https://yangtichu.github.io/co110a/圖/Computer.png)
