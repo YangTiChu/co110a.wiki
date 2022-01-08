@@ -48,8 +48,10 @@ CHIP ALU {
 }
 ```
 
-zx，nx代表使x為0和取非x，
+zx，nx代表使x為0和取非x
+
 f為1時，輸出x+y，反之輸出x&y
+
 no為1時，輸出非out
 
 ![ALU](https://yangtichu.github.io/co110a/圖/ALU.jpg)
