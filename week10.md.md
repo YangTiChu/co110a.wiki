@@ -1,0 +1,1 @@
+[證明ALU中的一條等式](https://github.com/ccccourse/co110a/issues/16#issuecomment-930727496)
