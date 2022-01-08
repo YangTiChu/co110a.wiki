@@ -19,7 +19,7 @@ CHIP CPU {
         pc[15];          // address of next instruction
 
     PARTS:
-    Not(in=instruction[15],out=ni);
+    Not(in=instruction[15],out=ni);  // 從instruction抓出c當sel
     Mux16(a=outtM,b=instruction,sel=ni,out=i);
 
     Or(a=ni,b=instruction[5],out=intoA);
