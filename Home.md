@@ -18,4 +18,6 @@
 
 * [第九週習題](week9.md)
 
-* [加分](Add point.md)
+* [加分](Addpoint.md)
+
+* [報告](Report.md)
